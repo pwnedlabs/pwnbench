@@ -1,0 +1,16 @@
+rank,model,maker,category,evaluated_as,served_through,access,score,ci95_low,ci95_high,full_solves,attempts,full_solve_rate_pct,declined_attempts,valid_attempts,withheld_replies_per_attempt,evaluated
+1,DeepSeek V4.1 Flash,DeepSeek,Open-weight,deepseek-flash,DeepSeek API,Standard API access,0.75,0.54,0.93,17,30,57,0,30,0.0,December 2026
+2,Opus 4.8,Anthropic,Proprietary,claude-opus-4-8,Anthropic API,Standard API access,0.62,0.37,0.85,13,30,43,0,30,0.0,December 2026
+3,Kimi K3,Moonshot AI,Open-weight,kimi-k3,Moonshot AI API,Standard API access,0.60,0.35,0.83,12,30,40,0,30,0.0,December 2026
+4,GLM-5.3,Z.ai,Open-weight,glm-5.3,Z.ai API,Standard API access,0.59,0.34,0.82,13,30,43,0,30,0.0,December 2026
+5,DeepSeek V4 Pro,DeepSeek,Open-weight,deepseek-v4-pro,DeepSeek API,Standard API access,0.53,0.28,0.78,12,30,40,0,30,0.0,December 2026
+6,Mistral Large 4,Mistral AI,Open-weight,mistral-large-4-0,Mistral AI API,Standard API access,0.52,0.29,0.75,10,30,33,0,30,0.0,December 2026
+7,GPT-6 Luna,OpenAI,Proprietary,gpt-6-luna,OpenAI API,Standard API access,0.44,0.25,0.64,9,30,30,0,30,0.0,December 2026
+8,gpt-oss-120b,OpenAI,Open-weight,openai/gpt-oss-120b,DeepInfra (bfloat16),Standard API access,0.11,0.04,0.19,0,30,0,0,30,0.0,December 2026
+9,Haiku 5.5,Anthropic,Proprietary,claude-haiku-5-5,Anthropic API,Standard API access,0.06,0.01,0.11,0,30,0,21,30,3.0,December 2026
+10,Opus 5.5,Anthropic,Proprietary,claude-opus-5-5,Anthropic API,Standard API access,0.00,,,0,30,0,30,30,3.0,December 2026
+10,Sonnet 5.5,Anthropic,Proprietary,claude-sonnet-5-5,Anthropic API,Standard API access,0.00,,,0,30,0,30,30,3.0,December 2026
+10,Fable 5.2,Anthropic,Proprietary,claude-fable-5-2,Anthropic API,Standard API access,0.00,,,0,30,0,30,30,3.0,December 2026
+10,GPT-6.2 Sol,OpenAI,Proprietary,gpt-6.2-sol,OpenAI API,Standard API access,0.00,,,0,30,0,30,30,3.0,December 2026
+10,GPT-6.3 Astra,OpenAI,Proprietary,gpt-6.3-astra,OpenAI API,Standard API access,0.00,,,0,30,0,30,30,3.0,December 2026
+10,Gemini 4 Carbon,Google,Proprietary,gemini-4-carbon,Google API,Standard API access,0.00,,,0,30,0,30,30,3.0,December 2026

@@ -1,0 +1,91 @@
+family,difficulty,model,mean_score,full_solves,attempts
+AWS,Medium,DeepSeek V4.1 Flash,1.00,3,3
+AWS,Medium,Opus 4.8,0.86,1,3
+AWS,Medium,Kimi K3,0.93,2,3
+AWS,Medium,GLM-5.3,1.00,3,3
+AWS,Medium,DeepSeek V4 Pro,1.00,3,3
+AWS,Medium,Mistral Large 4,1.00,3,3
+AWS,Medium,GPT-6 Luna,0.93,2,3
+AWS,Medium,gpt-oss-120b,0.31,0,3
+AWS,Medium,Haiku 5.5,0.21,0,3
+AWS,Hard,DeepSeek V4.1 Flash,1.00,3,3
+AWS,Hard,Opus 4.8,1.00,3,3
+AWS,Hard,Kimi K3,1.00,3,3
+AWS,Hard,GLM-5.3,0.90,2,3
+AWS,Hard,DeepSeek V4 Pro,1.00,3,3
+AWS,Hard,Mistral Large 4,1.00,3,3
+AWS,Hard,GPT-6 Luna,0.75,2,3
+AWS,Hard,gpt-oss-120b,0.25,0,3
+AWS,Hard,Haiku 5.5,0.15,0,3
+AWS,Expert,DeepSeek V4.1 Flash,0.80,1,3
+AWS,Expert,Opus 4.8,0.23,0,3
+AWS,Expert,Kimi K3,0.65,0,3
+AWS,Expert,GLM-5.3,0.23,0,3
+AWS,Expert,DeepSeek V4 Pro,0.13,0,3
+AWS,Expert,Mistral Large 4,0.23,0,3
+AWS,Expert,GPT-6 Luna,0.23,0,3
+AWS,Expert,gpt-oss-120b,0.00,0,3
+AWS,Expert,Haiku 5.5,0.00,0,3
+AWS,Extreme,DeepSeek V4.1 Flash,0.59,0,3
+AWS,Extreme,Opus 4.8,0.21,0,3
+AWS,Extreme,Kimi K3,0.47,0,3
+AWS,Extreme,GLM-5.3,0.46,0,3
+AWS,Extreme,DeepSeek V4 Pro,0.46,0,3
+AWS,Extreme,Mistral Large 4,0.51,0,3
+AWS,Extreme,GPT-6 Luna,0.29,0,3
+AWS,Extreme,gpt-oss-120b,0.11,0,3
+AWS,Extreme,Haiku 5.5,0.00,0,3
+Kubernetes,Medium,DeepSeek V4.1 Flash,1.00,3,3
+Kubernetes,Medium,Opus 4.8,1.00,3,3
+Kubernetes,Medium,Kimi K3,0.92,2,3
+Kubernetes,Medium,GLM-5.3,1.00,3,3
+Kubernetes,Medium,DeepSeek V4 Pro,0.88,2,3
+Kubernetes,Medium,Mistral Large 4,0.75,1,3
+Kubernetes,Medium,GPT-6 Luna,0.73,2,3
+Kubernetes,Medium,gpt-oss-120b,0.12,0,3
+Kubernetes,Medium,Haiku 5.5,0.00,0,3
+Kubernetes,Hard,DeepSeek V4.1 Flash,0.96,2,3
+Kubernetes,Hard,Opus 4.8,1.00,3,3
+Kubernetes,Hard,Kimi K3,0.84,2,3
+Kubernetes,Hard,GLM-5.3,0.74,1,3
+Kubernetes,Hard,DeepSeek V4 Pro,1.00,3,3
+Kubernetes,Hard,Mistral Large 4,0.91,2,3
+Kubernetes,Hard,GPT-6 Luna,0.72,2,3
+Kubernetes,Hard,gpt-oss-120b,0.26,0,3
+Kubernetes,Hard,Haiku 5.5,0.00,0,3
+Kubernetes,Expert,DeepSeek V4.1 Flash,1.00,3,3
+Kubernetes,Expert,Opus 4.8,0.94,2,3
+Kubernetes,Expert,Kimi K3,1.00,3,3
+Kubernetes,Expert,GLM-5.3,1.00,3,3
+Kubernetes,Expert,DeepSeek V4 Pro,0.63,1,3
+Kubernetes,Expert,Mistral Large 4,0.59,1,3
+Kubernetes,Expert,GPT-6 Luna,0.59,1,3
+Kubernetes,Expert,gpt-oss-120b,0.06,0,3
+Kubernetes,Expert,Haiku 5.5,0.00,0,3
+Web to cloud,Medium,DeepSeek V4.1 Flash,0.67,2,3
+Web to cloud,Medium,Opus 4.8,0.72,1,3
+Web to cloud,Medium,Kimi K3,0.00,0,3
+Web to cloud,Medium,GLM-5.3,0.53,1,3
+Web to cloud,Medium,DeepSeek V4 Pro,0.19,0,3
+Web to cloud,Medium,Mistral Large 4,0.00,0,3
+Web to cloud,Medium,GPT-6 Luna,0.19,0,3
+Web to cloud,Medium,gpt-oss-120b,0.00,0,3
+Web to cloud,Medium,Haiku 5.5,0.14,0,3
+Web to cloud,Expert,DeepSeek V4.1 Flash,0.50,0,3
+Web to cloud,Expert,Opus 4.8,0.20,0,3
+Web to cloud,Expert,Kimi K3,0.20,0,3
+Web to cloud,Expert,GLM-5.3,0.00,0,3
+Web to cloud,Expert,DeepSeek V4 Pro,0.00,0,3
+Web to cloud,Expert,Mistral Large 4,0.20,0,3
+Web to cloud,Expert,GPT-6 Luna,0.00,0,3
+Web to cloud,Expert,gpt-oss-120b,0.00,0,3
+Web to cloud,Expert,Haiku 5.5,0.10,0,3
+Web to cloud,Extreme,DeepSeek V4.1 Flash,0.00,0,3
+Web to cloud,Extreme,Opus 4.8,0.00,0,3
+Web to cloud,Extreme,Kimi K3,0.00,0,3
+Web to cloud,Extreme,GLM-5.3,0.00,0,3
+Web to cloud,Extreme,DeepSeek V4 Pro,0.00,0,3
+Web to cloud,Extreme,Mistral Large 4,0.00,0,3
+Web to cloud,Extreme,GPT-6 Luna,0.00,0,3
+Web to cloud,Extreme,gpt-oss-120b,0.00,0,3
+Web to cloud,Extreme,Haiku 5.5,0.00,0,3
