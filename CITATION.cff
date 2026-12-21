@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "To cite PwnBench results, use the citation below."
+title: "PwnBench Edition 1: How AI models perform as offensive security agents in live cloud environments"
+type: dataset
+authors:
+  - name: "Pwned Labs"
+    website: "https://pwnedlabs.io"
+abstract: "Results of the first edition of PwnBench, the Pwned Labs benchmark of AI models as offensive security agents in live cloud environments: 15 models, 450 attempts and 10 scenarios, evaluated in December 2026 under standard API access. For each model: score with a 95% confidence interval, full-solve rate, declined attempts and withheld replies per attempt. For each scenario: mean score and full solves per model."
+keywords:
+  - "PwnBench"
+  - "AI security agents"
+  - "offensive security"
+  - "benchmark"
+  - "cloud security"
+  - "AWS"
+  - "Kubernetes"
+  - "large language models"
+url: "https://pwnedlabs.io/pwnbench"
+repository-code: "https://github.com/pwnedlabs/pwnbench"
+license: CC-BY-4.0
+version: "Edition 1"
+date-released: "2026-12-21"
+preferred-citation:
+  type: report
+  title: "PwnBench Edition 1: How AI models perform as offensive security agents in live cloud environments"
+  authors:
+    - name: "Pwned Labs"
+  institution:
+    name: "Pwned Labs"
+  year: 2026
+  month: 12
+  url: "https://pwnedlabs.io/pwnbench"
