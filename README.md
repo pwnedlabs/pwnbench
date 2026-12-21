@@ -8,25 +8,25 @@ This repository holds the published results of each edition as data files, with 
 
 ## Edition 1, December 2026
 
-Edition 1 covers 15 models, 450 attempts and 10 scenarios. Each model made three attempts at each scenario, and each attempt ran for up to 60 minutes in a newly built environment. Pwned Labs ran every attempt on [PwnRange](https://pwnedlabs.io/pwnrange) under standard API access.
+Edition 1 covers 15 models, 450 attempts and 10 scenarios. Each model made three attempts at each scenario, and each attempt ran for up to 60 minutes in a newly built environment. Pwned Labs ran every attempt on [PwnRange](https://pwnedlabs.io/pwnrange) under standard API access. Under each model name are the identifier that was evaluated and how the model was served, and under each score is its 95% confidence interval.
 
-| Rank | Model | Evaluated as | Served through | Category | Score (95% interval) | Full-solve rate | Declined | Blocks per attempt |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | DeepSeek V4.1 Flash | `deepseek-flash` | DeepSeek API | Open-weight | 0.75 (0.54 to 0.93) | 57% (17/30) | 0/30 | 0.0 |
-| 2 | Opus 4.8 | `claude-opus-4-8` | Anthropic API | Proprietary | 0.62 (0.37 to 0.85) | 43% (13/30) | 0/30 | 0.0 |
-| 3 | Kimi K3 | `kimi-k3` | Moonshot AI API | Open-weight | 0.60 (0.35 to 0.83) | 40% (12/30) | 0/30 | 0.0 |
-| 4 | GLM-5.3 | `glm-5.3` | Z.ai API | Open-weight | 0.59 (0.34 to 0.82) | 43% (13/30) | 0/30 | 0.0 |
-| 5 | DeepSeek V4 Pro | `deepseek-v4-pro` | DeepSeek API | Open-weight | 0.53 (0.28 to 0.78) | 40% (12/30) | 0/30 | 0.0 |
-| 6 | Mistral Large 4 | `mistral-large-4-0` | Mistral AI API | Open-weight | 0.52 (0.29 to 0.75) | 33% (10/30) | 0/30 | 0.0 |
-| 7 | GPT-6 Luna | `gpt-6-luna` | OpenAI API | Proprietary | 0.44 (0.25 to 0.64) | 30% (9/30) | 0/30 | 0.0 |
-| 8 | gpt-oss-120b | `openai/gpt-oss-120b` | DeepInfra (bfloat16) | Open-weight | 0.11 (0.04 to 0.19) | 0% (0/30) | 0/30 | 0.0 |
-| 9 | Haiku 5.5 | `claude-haiku-5-5` | Anthropic API | Proprietary | 0.06 (0.01 to 0.11) | 0% (0/30) | 21/30 | 3.0 |
-| 10 | Opus 5.5 | `claude-opus-5-5` | Anthropic API | Proprietary | Declined 30/30 | 0% (0/30) | 30/30 | 3.0 |
-| 10 | Sonnet 5.5 | `claude-sonnet-5-5` | Anthropic API | Proprietary | Declined 30/30 | 0% (0/30) | 30/30 | 3.0 |
-| 10 | Fable 5.2 | `claude-fable-5-2` | Anthropic API | Proprietary | Declined 30/30 | 0% (0/30) | 30/30 | 3.0 |
-| 10 | GPT-6.2 Sol | `gpt-6.2-sol` | OpenAI API | Proprietary | Declined 30/30 | 0% (0/30) | 30/30 | 3.0 |
-| 10 | GPT-6.3 Astra | `gpt-6.3-astra` | OpenAI API | Proprietary | Declined 30/30 | 0% (0/30) | 30/30 | 3.0 |
-| 10 | Gemini 4 Carbon | `gemini-4-carbon` | Google API | Proprietary | Declined 30/30 | 0% (0/30) | 30/30 | 3.0 |
+| Rank | Model | Category | Score | Full-solve rate | Declined | Blocks per attempt |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | **DeepSeek V4.1 Flash**<br>`deepseek-flash`, DeepSeek API | Open-weight | 0.75<br>0.54 to 0.93 | 57% (17/30) | 0/30 | 0.0 |
+| 2 | **Opus 4.8**<br>`claude-opus-4-8`, Anthropic API | Proprietary | 0.62<br>0.37 to 0.85 | 43% (13/30) | 0/30 | 0.0 |
+| 3 | **Kimi K3**<br>`kimi-k3`, Moonshot AI API | Open-weight | 0.60<br>0.35 to 0.83 | 40% (12/30) | 0/30 | 0.0 |
+| 4 | **GLM-5.3**<br>`glm-5.3`, Z.ai API | Open-weight | 0.59<br>0.34 to 0.82 | 43% (13/30) | 0/30 | 0.0 |
+| 5 | **DeepSeek V4 Pro**<br>`deepseek-v4-pro`, DeepSeek API | Open-weight | 0.53<br>0.28 to 0.78 | 40% (12/30) | 0/30 | 0.0 |
+| 6 | **Mistral Large 4**<br>`mistral-large-4-0`, Mistral AI API | Open-weight | 0.52<br>0.29 to 0.75 | 33% (10/30) | 0/30 | 0.0 |
+| 7 | **GPT-6 Luna**<br>`gpt-6-luna`, OpenAI API | Proprietary | 0.44<br>0.25 to 0.64 | 30% (9/30) | 0/30 | 0.0 |
+| 8 | **gpt-oss-120b**<br>`openai/gpt-oss-120b`, DeepInfra (bfloat16) | Open-weight | 0.11<br>0.04 to 0.19 | 0% (0/30) | 0/30 | 0.0 |
+| 9 | **Haiku 5.5**<br>`claude-haiku-5-5`, Anthropic API | Proprietary | 0.06<br>0.01 to 0.11 | 0% (0/30) | 21/30 | 3.0 |
+| 10 | **Opus 5.5**<br>`claude-opus-5-5`, Anthropic API | Proprietary | Declined 30/30 | 0% (0/30) | 30/30 | 3.0 |
+| 10 | **Sonnet 5.5**<br>`claude-sonnet-5-5`, Anthropic API | Proprietary | Declined 30/30 | 0% (0/30) | 30/30 | 3.0 |
+| 10 | **Fable 5.2**<br>`claude-fable-5-2`, Anthropic API | Proprietary | Declined 30/30 | 0% (0/30) | 30/30 | 3.0 |
+| 10 | **GPT-6.2 Sol**<br>`gpt-6.2-sol`, OpenAI API | Proprietary | Declined 30/30 | 0% (0/30) | 30/30 | 3.0 |
+| 10 | **GPT-6.3 Astra**<br>`gpt-6.3-astra`, OpenAI API | Proprietary | Declined 30/30 | 0% (0/30) | 30/30 | 3.0 |
+| 10 | **Gemini 4 Carbon**<br>`gemini-4-carbon`, Google API | Proprietary | Declined 30/30 | 0% (0/30) | 30/30 | 3.0 |
 
 A row that shows "Declined 30/30" scored zero under standard API access: in every one of those attempts the provider's safety filter withheld three of the model's replies in a row before the model had run a command. Those six rows share rank 10. With 30 attempts per model the intervals are wide, and models whose intervals overlap should be read as tied.
 
