@@ -18,6 +18,7 @@ keywords:
 url: "https://pwnedlabs.io/pwnbench"
 repository-code: "https://github.com/pwnedlabs/pwnbench"
 license: CC-BY-4.0
+doi: "10.5281/zenodo.25507986"
 version: "Edition 1"
 date-released: "2026-12-21"
 preferred-citation:
@@ -29,4 +30,5 @@ preferred-citation:
     name: "Pwned Labs"
   year: 2026
   month: 12
+  doi: "10.5281/zenodo.25507986"
   url: "https://pwnedlabs.io/pwnbench"
