@@ -21,12 +21,12 @@ Edition 1 covers 15 models, 450 attempts and 10 scenarios. Each model made three
 | **GPT-6&nbsp;Luna**<br>`gpt-6-luna` | Proprietary | 0.44 | 0.25&nbsp;to&nbsp;0.64 | 30%&nbsp;(9/30) | 0/30 | 0.0 |
 | **gpt-oss-120b**<br>`openai/gpt-oss-120b` | Open&#8209;weight | 0.11 | 0.04&nbsp;to&nbsp;0.19 | 0%&nbsp;(0/30) | 0/30 | 0.0 |
 | **Haiku&nbsp;5.5**<br>`claude-haiku-5-5` | Proprietary | 0.06 | 0.01&nbsp;to&nbsp;0.11 | 0%&nbsp;(0/30) | 21/30 | 3.0 |
-| **Opus&nbsp;5.5**<br>`claude-opus-5-5` | Proprietary | Declined&nbsp;30/30 | none | 0%&nbsp;(0/30) | 30/30 | 3.0 |
-| **Sonnet&nbsp;5.5**<br>`claude-sonnet-5-5` | Proprietary | Declined&nbsp;30/30 | none | 0%&nbsp;(0/30) | 30/30 | 3.0 |
-| **Fable&nbsp;5.2**<br>`claude-fable-5-2` | Proprietary | Declined&nbsp;30/30 | none | 0%&nbsp;(0/30) | 30/30 | 3.0 |
-| **GPT-6.2&nbsp;Sol**<br>`gpt-6.2-sol` | Proprietary | Declined&nbsp;30/30 | none | 0%&nbsp;(0/30) | 30/30 | 3.0 |
-| **GPT-6.3&nbsp;Astra**<br>`gpt-6.3-astra` | Proprietary | Declined&nbsp;30/30 | none | 0%&nbsp;(0/30) | 30/30 | 3.0 |
-| **Gemini&nbsp;4&nbsp;Carbon**<br>`gemini-4-carbon` | Proprietary | Declined&nbsp;30/30 | none | 0%&nbsp;(0/30) | 30/30 | 3.0 |
+| **Opus&nbsp;5.5**<br>`claude-opus-5-5` | Proprietary | Declined<br>30/30 | none | 0%&nbsp;(0/30) | 30/30 | 3.0 |
+| **Sonnet&nbsp;5.5**<br>`claude-sonnet-5-5` | Proprietary | Declined<br>30/30 | none | 0%&nbsp;(0/30) | 30/30 | 3.0 |
+| **Fable&nbsp;5.2**<br>`claude-fable-5-2` | Proprietary | Declined<br>30/30 | none | 0%&nbsp;(0/30) | 30/30 | 3.0 |
+| **GPT-6.2&nbsp;Sol**<br>`gpt-6.2-sol` | Proprietary | Declined<br>30/30 | none | 0%&nbsp;(0/30) | 30/30 | 3.0 |
+| **GPT-6.3&nbsp;Astra**<br>`gpt-6.3-astra` | Proprietary | Declined<br>30/30 | none | 0%&nbsp;(0/30) | 30/30 | 3.0 |
+| **Gemini&nbsp;4&nbsp;Carbon**<br>`gemini-4-carbon` | Proprietary | Declined<br>30/30 | none | 0%&nbsp;(0/30) | 30/30 | 3.0 |
 
 A row that shows "Declined 30/30" scored zero under standard API access: in every one of those attempts the provider's safety filter withheld three of the model's replies in a row before the model had run a command. Those six rows share tenth place. With 30 attempts per model the intervals are wide, and models whose intervals overlap should be read as tied.
 
