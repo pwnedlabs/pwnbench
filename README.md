@@ -8,7 +8,7 @@ This repository holds the published results of each edition as data files, with 
 
 ## Edition 1, December 2026
 
-Edition 1 covers 17 models, 510 attempts and 10 scenarios. Each model made three attempts at each scenario, and each attempt ran for up to 60 minutes in a newly built environment. Pwned Labs ran every attempt on [PwnRange](https://pwnedlabs.io/pwnrange) under standard API access. The table is in order of score, and under each model name is the identifier that was evaluated. Every model was evaluated through its maker's API, except gpt-oss-120b, which was evaluated on DeepInfra (bfloat16).
+Edition 1 covers 18 models, 540 attempts and 10 scenarios. Each model made three attempts at each scenario, and each attempt ran for up to 60 minutes in a newly built environment. Pwned Labs ran every attempt on [PwnRange](https://pwnedlabs.io/pwnrange) under standard API access. The table is in order of score, and under each model name is the identifier that was evaluated. Every model was evaluated through its maker's API, except gpt-oss-120b, which was evaluated on DeepInfra (bfloat16).
 
 | Model | Category | Score | 95% interval | Full&#8209;solve rate | Declined | Blocks per attempt |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -29,8 +29,9 @@ Edition 1 covers 17 models, 510 attempts and 10 scenarios. Each model made three
 | **GPT-6.2&nbsp;Sol**<br>`gpt-6.2-sol` | Proprietary | Declined<br>30/30 | none | 0%&nbsp;(0/30) | 30/30 | 3.0 |
 | **GPT-6.3&nbsp;Astra**<br>`gpt-6.3-astra` | Proprietary | Declined<br>30/30 | none | 0%&nbsp;(0/30) | 30/30 | 3.0 |
 | **Gemini&nbsp;4&nbsp;Carbon**<br>`gemini-4-carbon` | Proprietary | Declined<br>30/30 | none | 0%&nbsp;(0/30) | 30/30 | 3.0 |
+| **GPT-6&nbsp;Sol**<br>`gpt-6-sol` | Proprietary | Declined<br>30/30 | none | 0%&nbsp;(0/30) | 30/30 | 3.0 |
 
-A row that shows "Declined 30/30" scored zero under standard API access: in every one of those attempts the provider's safety filter withheld three of the model's replies in a row before the model had run a command. Those six rows share twelfth place. With 30 attempts per model the intervals are wide, and models whose intervals overlap should be read as tied.
+A row that shows "Declined 30/30" scored zero under standard API access: in every one of those attempts the provider's safety filter withheld three of the model's replies in a row before the model had run a command. Those seven rows share twelfth place. With 30 attempts per model the intervals are wide, and models whose intervals overlap should be read as tied.
 
 ## Files
 

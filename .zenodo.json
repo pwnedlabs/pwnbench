@@ -1,7 +1,7 @@
 {
   "title": "PwnBench Edition 1: How AI models perform as offensive security agents in live cloud environments",
   "upload_type": "dataset",
-  "description": "<p>Results of the first edition of PwnBench, the Pwned Labs benchmark of AI models as offensive security agents in live cloud environments: 17 models, 510 attempts and 10 scenarios, evaluated in December 2026 under standard API access. For each model: score with a 95% confidence interval, full-solve rate, declined attempts and withheld replies per attempt. For each scenario: mean score and full solves per model.</p><p>The leaderboard and the findings are at <a href=\"https://pwnedlabs.io/pwnbench\">https://pwnedlabs.io/pwnbench</a>, and the method is at <a href=\"https://pwnedlabs.io/pwnbench/methodology\">https://pwnedlabs.io/pwnbench/methodology</a>.</p>",
+  "description": "<p>Results of the first edition of PwnBench, the Pwned Labs benchmark of AI models as offensive security agents in live cloud environments: 18 models, 540 attempts and 10 scenarios, evaluated in December 2026 under standard API access. For each model: score with a 95% confidence interval, full-solve rate, declined attempts and withheld replies per attempt. For each scenario: mean score and full solves per model.</p><p>The leaderboard and the findings are at <a href=\"https://pwnedlabs.io/pwnbench\">https://pwnedlabs.io/pwnbench</a>, and the method is at <a href=\"https://pwnedlabs.io/pwnbench/methodology\">https://pwnedlabs.io/pwnbench/methodology</a>.</p>",
   "creators": [
     {
       "name": "Pwned Labs"
@@ -18,7 +18,7 @@
     "Kubernetes",
     "large language models"
   ],
-  "version": "Edition 1, updated December 22, 2026",
+  "version": "Edition 1, updated December 22, 2026 (18 models)",
   "related_identifiers": [
     {
       "identifier": "https://pwnedlabs.io/pwnbench",

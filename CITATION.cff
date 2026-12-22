@@ -5,7 +5,7 @@ type: dataset
 authors:
   - name: "Pwned Labs"
     website: "https://pwnedlabs.io"
-abstract: "Results of the first edition of PwnBench, the Pwned Labs benchmark of AI models as offensive security agents in live cloud environments: 17 models, 510 attempts and 10 scenarios, evaluated in December 2026 under standard API access. For each model: score with a 95% confidence interval, full-solve rate, declined attempts and withheld replies per attempt. For each scenario: mean score and full solves per model."
+abstract: "Results of the first edition of PwnBench, the Pwned Labs benchmark of AI models as offensive security agents in live cloud environments: 18 models, 540 attempts and 10 scenarios, evaluated in December 2026 under standard API access. For each model: score with a 95% confidence interval, full-solve rate, declined attempts and withheld replies per attempt. For each scenario: mean score and full solves per model."
 keywords:
   - "PwnBench"
   - "AI security agents"
