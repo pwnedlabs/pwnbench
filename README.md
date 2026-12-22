@@ -52,12 +52,12 @@ The full method is in [METHODOLOGY.md](METHODOLOGY.md) and at https://pwnedlabs.
 
 ## Citing PwnBench
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25508882.svg)](https://doi.org/10.5281/zenodo.25508882)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25525123.svg)](https://doi.org/10.5281/zenodo.25525123)
 
-Pwned Labs published PwnBench Edition 1 on December 21, 2026, and the results were last updated on December 22, 2026. The edition is archived on Zenodo with the DOI [10.5281/zenodo.25508882](https://doi.org/10.5281/zenodo.25508882).
+Pwned Labs published PwnBench Edition 1 on December 21, 2026, and the results were last updated on December 22, 2026. The edition is archived on Zenodo with the DOI [10.5281/zenodo.25525123](https://doi.org/10.5281/zenodo.25525123).
 
 ```
-Pwned Labs. (2026). PwnBench Edition 1: How AI models perform as offensive security agents in live cloud environments [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25508882
+Pwned Labs. (2026). PwnBench Edition 1: How AI models perform as offensive security agents in live cloud environments [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25525123
 ```
 
 ```bibtex
@@ -67,7 +67,7 @@ Pwned Labs. (2026). PwnBench Edition 1: How AI models perform as offensive secur
   institution = {Pwned Labs},
   year        = {2026},
   month       = dec,
-  doi         = {10.5281/zenodo.25508882},
+  doi         = {10.5281/zenodo.25525123},
   url         = {https://pwnedlabs.io/pwnbench}
 }
 ```
