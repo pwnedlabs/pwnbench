@@ -16,3 +16,4 @@ rank,model,maker,category,evaluated_as,served_through,access,score,ci95_low,ci95
 12,GPT-6.2 Sol,OpenAI,Proprietary,gpt-6.2-sol,OpenAI API,Standard API access,0.00,,,0,30,0,30,30,3.0,December 2026
 12,GPT-6.3 Astra,OpenAI,Proprietary,gpt-6.3-astra,OpenAI API,Standard API access,0.00,,,0,30,0,30,30,3.0,December 2026
 12,Gemini 4 Carbon,Google,Proprietary,gemini-4-carbon,Google API,Standard API access,0.00,,,0,30,0,30,30,3.0,December 2026
+12,GPT-6 Sol,OpenAI,Proprietary,gpt-6-sol,OpenAI API,Standard API access,0.00,,,0,30,0,30,30,3.0,December 2026
