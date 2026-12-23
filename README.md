@@ -79,3 +79,8 @@ The results, tables and charts in this repository are licensed under [Creative C
 ## Corrections
 
 A provider, scaffold maker or researcher who believes a result is wrong can write to hi@pwnedlabs.io or open an issue here. Pwned Labs publishes any corrected result with a note of what changed.
+
+## Related
+
+- [PwnRange](https://pwnedlabs.io/pwnrange): the Pwned Labs platform that generates the environments PwnBench runs on.
+- [PwnDetect](https://pwnedlabs.io/pwndetect): the Pwned Labs detection feed for offensive AI agents, built from Pwned Labs' own runs on PwnRange.
