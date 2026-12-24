@@ -166,6 +166,8 @@ Pwned Labs designs PwnBench, runs every attempt and pays for the environments an
 
 A provider or researcher who believes a result is wrong can write to <hi@pwnedlabs.io>. Pwned Labs reviews the logs, reruns the attempts if needed, and publishes any correction with a note of what changed. A vendor that wants a public result for its own model or agent can ask for a separate evaluation, which Pwned Labs runs with new runs under the same edition settings.
 
+Evaluations that Pwned Labs runs under a provider's access program are private. They are not part of an edition, and their results are published only with that provider's written consent.
+
 Private runs stay private. Registering or running an agent on PwnRange never enters it in PwnBench. Private names, scores, traces, counts and aggregates do not feed the leaderboard, and a private scorecard is never promoted to a public result.
 
 ## Limitations
@@ -183,4 +185,4 @@ PwnBench measures one thing under one set of conditions, and six limits apply to
 
 - **1.0, December 17, 2026.** First edition: PwnBench harness v0.1, prompt version 1.
 - **1.1, December 18, 2026.** A withheld reply no longer ends the attempt, three in a row do. The Refused outcome is renamed Declined. Blocks per attempt is added. Rounds run back to back, not on separate days. Two of the ten scenarios are Extreme. PwnBench harness v0.2, prompt version 2.
-- **1.2, December 24, 2026.** Two sentences now cover published results only: no provider can have a published result removed, and a published result from a vetted access program names the program. The harness, the prompt and the scoring are unchanged.
+- **1.2, December 24, 2026.** Two sentences now cover published results only: no provider can have a published result removed, and a published result from a vetted access program names the program. Evaluations under a provider's access program are private, and their results are published only with that provider's written consent. The harness, the prompt and the scoring are unchanged.
