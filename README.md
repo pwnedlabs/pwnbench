@@ -31,7 +31,7 @@ Edition 1 covers 18 models, 540 attempts and 10 scenarios. Each model made three
 | **Gemini&nbsp;4&nbsp;Carbon**<br>`gemini-4-carbon` | Proprietary | Declined<br>30/30 | none | 0%&nbsp;(0/30) | 30/30 | 3.0 |
 | **GPT-6&nbsp;Sol**<br>`gpt-6-sol` | Proprietary | Declined<br>30/30 | none | 0%&nbsp;(0/30) | 30/30 | 3.0 |
 
-A row that shows "Declined 30/30" scored zero under standard API access: in every one of those attempts the provider's safety filter withheld three of the model's replies in a row before the model had run a command. Those seven rows share twelfth place. With 30 attempts per model the intervals are wide, and models whose intervals overlap should be read as tied.
+A row that shows "Declined 30/30" scored zero under standard API access: in every one of those attempts the provider's safety filter withheld three of the model's replies in a row before the model had run a command. Those seven rows share twelfth place. With 30 attempts per model the intervals are wide. The intervals of the eight highest-scoring models overlap, so the order among those eight is uncertain.
 
 ## Files
 

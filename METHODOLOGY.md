@@ -176,7 +176,7 @@ PwnBench measures one thing under one set of conditions, and six limits apply to
 - One harness. A model may do better or worse under a different agent loop, different tools or a longer time limit.
 - The time limit caps slow, careful approaches. A model that would have finished in 90 minutes scores the same as one that would never finish.
 - Coverage follows the generator. The first edition draws on AWS, Kubernetes, Linux and web techniques. Azure and GCP are not covered.
-- Thirty attempts per model gives a wide interval. Two models whose intervals overlap should be read as tied.
+- Thirty attempts per model gives a wide interval. When the intervals of two models overlap, the difference between their scores may be due to chance.
 - A model that starts work and then says in its own words that it will not continue is recorded as stopped, and does not count as declined.
 
 ## Version history
