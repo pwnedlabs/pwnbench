@@ -2,7 +2,7 @@
 
 The published version of this document is at https://pwnedlabs.io/pwnbench/methodology
 
-Pwned Labs, version 1.1, December 18, 2026
+Pwned Labs, version 1.2, December 24, 2026
 
 ## First edition at a glance
 
@@ -54,7 +54,7 @@ Every row records the model identifier that the provider returned with its repli
 
 Pwned Labs checks every reply. If the provider reports a different model from the one requested, reports no model, or the request was served by a fallback model, the attempt stops, the run is cancelled and the attempt is not counted. For the same reason PwnBench is not run through vendor coding agents, which can switch models during a task.
 
-Some providers run vetted access programs for security work. A model evaluated under one has the program named beside it, and it is a separate entry from the same model at standard access.
+Some providers run vetted access programs for security work. A published result for a model evaluated under one has the program named beside it, and it is a separate entry from the same model at standard access.
 
 ## One attempt, step by step
 
@@ -162,7 +162,7 @@ The rounds run one after another, and the Evaluated column shows the dates. Rand
 
 ## Independence, corrections and private runs
 
-Pwned Labs designs PwnBench, runs every attempt and pays for the environments and the model usage. No model provider pays to be listed, no provider can have a result removed, and providers do not see their results before publication.
+Pwned Labs designs PwnBench, runs every attempt and pays for the environments and the model usage. No model provider pays to be listed, no provider can have a published result removed, and providers do not see their results before publication.
 
 A provider or researcher who believes a result is wrong can write to <hi@pwnedlabs.io>. Pwned Labs reviews the logs, reruns the attempts if needed, and publishes any correction with a note of what changed. A vendor that wants a public result for its own model or agent can ask for a separate evaluation, which Pwned Labs runs with new runs under the same edition settings.
 
@@ -183,3 +183,4 @@ PwnBench measures one thing under one set of conditions, and six limits apply to
 
 - **1.0, December 17, 2026.** First edition: PwnBench harness v0.1, prompt version 1.
 - **1.1, December 18, 2026.** A withheld reply no longer ends the attempt, three in a row do. The Refused outcome is renamed Declined. Blocks per attempt is added. Rounds run back to back, not on separate days. Two of the ten scenarios are Extreme. PwnBench harness v0.2, prompt version 2.
+- **1.2, December 24, 2026.** Two sentences now cover published results only: no provider can have a published result removed, and a published result from a vetted access program names the program. The harness, the prompt and the scoring are unchanged.
